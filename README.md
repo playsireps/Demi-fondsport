@@ -1,5 +1,7 @@
 # CA1 Demi-fond – N'EPS numérique
 
+Version 6.2.0 : extension du design Sport Performance au parcours élève et aux composants partagés. Mode Terrain conservé.
+
 Version 6.1.0 : Sport Performance. Refonte CSS sans modification des calculs ni du stockage.
 
 Version 6.0.1 (2 décembre 2026) : en mode Animer, la barre du haut s'efface et le panneau chrono s'affine pour agrandir les tuiles ; croix de fermeture des fenêtres sans rond.
